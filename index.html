@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The LT Project – songs and travel films by Shai Sayag</title>
+<meta name="description" content="The LT Project: songs by Israeli TV editor Shai Sayag, made with AI and labelled as such, and The Lazy Traveler travel films.">
+<meta property="og:title" content="The LT Project – Shai Sayag">
+<meta property="og:description" content="Songs made with AI, openly labelled, and The Lazy Traveler travel films.">
+<meta property="og:image" content="img/say-it-back.jpg">
+<style>
+  * { box-sizing:border-box; }
+  a { text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 22px; }
+  h1 { font-size:clamp(36px,6.4vw,62px); line-height:1.05; margin:12px 0 16px; }
+  .lead { font-size:19px; max-width:720px; margin:0; }
+  nav { margin-top:28px; display:flex; flex-wrap:wrap; gap:10px; }
+  nav a { padding:8px 16px; border-radius:999px; font-size:15px; font-weight:600; }
+  nav a:hover { text-decoration:none; transform:translateY(-2px); }
+  section { padding:60px 0; }
+  h2 { font-size:30px; margin:0 0 8px; }
+  .sub { margin:0 0 28px; }
+  .grid { display:grid; gap:22px; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); }
+  .card { border-radius:18px; overflow:hidden; display:flex; flex-direction:column; transition:transform .2s; }
+  .card:hover { transform:translateY(-4px) rotate(-.4deg); }
+  .card img { width:100%; aspect-ratio:1/1; object-fit:cover; display:block; }
+  .card.film img { aspect-ratio:16/9; }
+  .card .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:6px; flex:1; }
+  .card h3 { margin:0; font-size:18px; }
+  .card p { margin:0; font-size:15px; }
+  .links { margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; gap:10px; font-size:14px; }
+  .links a { padding:4px 12px; border-radius:999px; font-weight:600; }
+  .links a:hover { text-decoration:none; }
+  .note { padding:14px 18px; border-radius:12px; margin-top:24px; }
+  .about { display:grid; gap:28px; grid-template-columns:1fr; }
+  @media (min-width:800px){ .about { grid-template-columns:1.4fr 1fr; } }
+  .facts { border-radius:18px; padding:18px 20px; }
+  .facts dt { font-size:14px; }
+  .facts dd { margin:0 0 12px; font-weight:600; }
+  ul.dl { padding-left:20px; margin:0; }
+  footer { padding:40px 0 60px; font-size:15px; }
+
+  body { margin:0; background:#fffdf5; color:#1d2433; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  header { padding:86px 0 64px; background:#ffcf3f; position:relative; }
+  header::before { content:""; position:absolute; left:0; right:0; top:0; height:16px; background:repeating-linear-gradient(90deg,#ff5a5f 0 40px,#00a6a6 40px 80px,#7b61ff 80px 120px,#ff9f1c 120px 160px,#2ec4b6 160px 200px); }
+  .brand { display:inline-block; font-size:14px; letter-spacing:.18em; text-transform:uppercase; font-weight:800; background:#1d2433; color:#ffcf3f; padding:4px 12px; border-radius:6px; transform:rotate(-2deg); }
+  h1 { color:#1d2433; }
+  .lead { color:#3a3420; }
+  nav a { color:#fff; background:#ff5a5f; box-shadow:3px 3px 0 #1d2433; }
+  nav a:nth-child(2){background:#00a6a6} nav a:nth-child(3){background:#7b61ff} nav a:nth-child(4){background:#ff9f1c} nav a:nth-child(5){background:#2ec4b6} nav a:nth-child(6){background:#1d2433}
+  a { color:#d63a3f; }
+  #tuwim { background:#fff1e0; } #films { background:#e6f7f6; } #press { background:#f1edff; } #contact { background:#ff5a5f; color:#fff; } #contact a { color:#fff; text-decoration:underline; }
+  h2 { display:inline-block; background:linear-gradient(transparent 60%,#ffcf3f 60%); padding:0 4px; }
+  .sub { color:#5b6275; }
+  .card { background:#fff; border:3px solid #1d2433; box-shadow:6px 6px 0 #1d2433; }
+  .grid .card:nth-child(4n+1) .body { background:#ffe2e3; } .grid .card:nth-child(4n+2) .body { background:#d8f4f2; }
+  .grid .card:nth-child(4n+3) .body { background:#e9e4ff; } .grid .card:nth-child(4n+4) .body { background:#ffedd2; }
+  .card p { color:#3f4659; }
+  .links a { background:#1d2433; color:#fff; }
+  .note { background:#fff; border:3px dashed #ff9f1c; color:#3f4659; }
+  .facts { background:#ffcf3f; border:3px solid #1d2433; box-shadow:6px 6px 0 #1d2433; } .facts dt { color:#5b4a10; }
+  footer { background:#1d2433; color:#ffcf3f; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">The LT Project</div>
+    <h1>Songs and travel films by Shai Sayag</h1>
+    <p class="lead">I'm an Israeli TV editor. I write songs as The LT Project and make travel films as The Lazy Traveler.</p>
+    <nav>
+      <a href="#songs">Songs</a>
+      <a href="#tuwim">Tuwim in Hebrew</a>
+      <a href="#films">Films</a>
+      <a href="#about">About</a>
+      <a href="#press">Press &amp; downloads</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="songs">
+  <div class="wrap">
+    <h2>Songs</h2>
+    <p class="sub">I write the lyrics and direct the music. The music is made with the AI tool Suno, and every release says so.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="img/say-it-back.jpg" alt="Say It Back cover">
+        <div class="body">
+          <h3>Say It Back</h3>
+          <p>Indie-pop love song about saying "I love you" first and waiting for the answer. November 2026.</p>
+          <div class="links"><a href="https://youtu.be/T76nKkRGSo8">Video</a><a href="https://drive.google.com/file/d/18f-4p8DdRc-R7e1cJWBX2X5-d-iwUbZq/view?usp=sharing">MP3 320</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/where-did-it-go.jpg" alt="Where Did It Go? cover">
+        <div class="body">
+          <h3>Where Did It Go?</h3>
+          <p>Indie-pop song about how fast time flies. November 2026.</p>
+          <div class="links"><a href="https://youtu.be/QYup-PyZ1WE">Video</a><a href="https://drive.google.com/file/d/1LhoQM-SV7Bsu5Smgk-a81WEuQ1SZxOC0/view?usp=sharing">MP3 320</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/elon.jpg" alt="I Wanna Be Elon Musk cover">
+        <div class="body">
+          <h3>I Wanna Be Elon Musk</h3>
+          <p>A comedy song: overdrawn, 3% battery, missed the bus – and dreaming of rockets.</p>
+          <div class="links"><a href="https://youtu.be/t4eN1A4NJKU">Video</a><a href="https://distrokid.com/hyperfollow/theltproject/i-wanna-be-elon-musk">All stores</a></div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:24px"><a href="https://open.spotify.com/artist/3T0R9DBTIpQwxfduXm9hcN">All songs on Spotify →</a></p>
+  </div>
+</section>
+
+<section id="tuwim">
+  <div class="wrap">
+    <h2>Julian Tuwim in Hebrew</h2>
+    <p class="sub">Songs from poems by the Polish-Jewish poet Julian Tuwim (1894–1953), in Hebrew translation by Adam Koren.</p>
+    <div class="grid">
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/acGUuQzuP5k/mqdefault.jpg" alt="Łódź lyric video">
+        <div class="body">
+          <h3>Łódź</h3>
+          <p>Tuwim's poem about his home city, sung in Hebrew.</p>
+          <div class="links"><a href="https://youtu.be/acGUuQzuP5k">Video</a></div>
+        </div>
+      </div>
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/8kY223XADhg/mqdefault.jpg" alt="Letter to a Parisian Woman lyric video">
+        <div class="body">
+          <h3>Letter to a Parisian Woman</h3>
+          <p>Tuwim's poem as a Hebrew song.</p>
+          <div class="links"><a href="https://youtu.be/8kY223XADhg">Video</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="films">
+  <div class="wrap">
+    <h2>Films – The Lazy Traveler</h2>
+    <p class="sub">Travel films I shoot and edit myself. Free to share with credit.</p>
+    <div class="grid">
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/96hOXwLER90/mqdefault.jpg" alt="Yucatán film">
+        <div class="body">
+          <h3>19 days in the Yucatán</h3>
+          <p>A 42-minute film: Maya pyramids, cenotes, Holbox, Isla Mujeres, Tulum and Las Coloradas. English AI narration.</p>
+          <div class="links"><a href="https://youtu.be/96hOXwLER90">Watch</a></div>
+        </div>
+      </div>
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/5l2cKYvHFAU/mqdefault.jpg" alt="Warsaw film">
+        <div class="body">
+          <h3>Warsaw, The City That Survived Everything</h3>
+          <p>The city's destruction and rebuilding.</p>
+          <div class="links"><a href="https://youtu.be/5l2cKYvHFAU">Watch</a></div>
+        </div>
+      </div>
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/w4pZhTxQctM/mqdefault.jpg" alt="March of the Living 2024 film">
+        <div class="body">
+          <h3>March of the Living 2024</h3>
+          <p>Filmed and edited at the March of the Living in Poland.</p>
+          <div class="links"><a href="https://www.youtube.com/watch?v=w4pZhTxQctM">Watch</a></div>
+        </div>
+      </div>
+      <div class="card film">
+        <img src="https://i.ytimg.com/vi/LgrCFzVU4gc/mqdefault.jpg" alt="Mis Padres hablan Ladino">
+        <div class="body">
+          <h3>Mis Padres hablan Ladino</h3>
+          <p>My parents speaking Ladino (Judeo-Spanish), the language of our Sephardic family.</p>
+          <div class="links"><a href="https://www.youtube.com/watch?v=LgrCFzVU4gc">Watch</a></div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:24px"><a href="https://www.youtube.com/@DOLLYPRO2009">The Lazy Traveler on YouTube →</a></p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About</h2>
+      <p>I'm Shai Sayag, a TV editor from Israel with 35 years of editing behind me. Among the shows I've edited are Survivor, Big Brother, Dancing with the Stars and The Voice, for Endemol, Keshet, Reshet, Kan, Armoza, Gil Productions and Abot Hameiri.</p>
+      <p>In 2026 I started The LT Project. I write the lyrics, direct the style, and produce the music with Suno. I edit the videos myself. What's left for the creator when a machine sings? The idea, the joke, the words and the edit – the same things I've done in TV for decades.</p>
+      <div class="note">Transparency: the music and vocals of The LT Project songs are generated with the AI tool Suno (paid plan), from my lyrics and direction. Every release is labelled as made with AI.</div>
+    </div>
+    <dl class="facts">
+      <dt>Based in</dt><dd>Israel</dd>
+      <dt>Genres</dt><dd>Indie-pop, comedy, Hebrew poetry songs</dd>
+      <dt>Distribution</dt><dd>DistroKid – Spotify, Apple Music and all stores</dd>
+      <dt>Films</dt><dd>The Lazy Traveler – YouTube</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="press">
+  <div class="wrap">
+    <h2>Press &amp; downloads</h2>
+    <p class="sub">For radio, press and podcasts.</p>
+    <ul class="dl">
+      <li>"Say It Back" – <a href="https://drive.google.com/file/d/18f-4p8DdRc-R7e1cJWBX2X5-d-iwUbZq/view?usp=sharing">MP3, 320 kbps</a> · <a href="img/say-it-back.jpg">cover</a></li>
+      <li>"Where Did It Go?" – <a href="https://drive.google.com/file/d/1LhoQM-SV7Bsu5Smgk-a81WEuQ1SZxOC0/view?usp=sharing">MP3, 320 kbps</a> · <a href="img/where-did-it-go.jpg">cover</a></li>
+      <li>WAV files, hi-res covers and subtitled videos – on request: <a href="mailto:music@theltproject.com">music@theltproject.com</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Music, radio and press: <a href="mailto:music@theltproject.com">music@theltproject.com</a><br>
+       Everything else: <a href="mailto:shai@theltproject.com">shai@theltproject.com</a></p>
+    <p><a href="https://open.spotify.com/artist/3T0R9DBTIpQwxfduXm9hcN">Spotify</a> · <a href="https://www.youtube.com/@DOLLYPRO2009">YouTube</a> · <a href="https://www.instagram.com/shaisayag/">Instagram</a> · <a href="https://x.com/SSayag">X</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Shai Sayag – The LT Project</div>
+</footer>
+
+</body>
+</html>
