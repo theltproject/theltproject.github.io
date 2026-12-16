@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Out-of-Office Kit – auto-reply, video call background, email signature | The LT Project</title>
+<meta name="description" content="Going dark for GTA 6? Free out-of-office kit: copy-paste auto-replies, a Zoom / Teams / Meet background, an email signature and a status line. See you next year.">
+<meta property="og:title" content="The GTA 6 Out-of-Office Kit">
+<meta property="og:description" content="Auto-reply texts, a video call background and an email signature for everyone who is &quot;on GTA 6&quot;. Free.">
+<meta property="og:image" content="https://theltproject.com/img/ooo-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fffdf5; color:#1d2433; font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  a { color:#d63a3f; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 22px; }
+  header { padding:64px 0 48px; background:#ffcf3f; position:relative; }
+  header::before { content:""; position:absolute; left:0; right:0; top:0; height:16px; background:repeating-linear-gradient(90deg,#ff5a5f 0 40px,#00a6a6 40px 80px,#7b61ff 80px 120px,#ff9f1c 120px 160px,#2ec4b6 160px 200px); }
+  .brand { display:inline-block; font-size:14px; letter-spacing:.18em; text-transform:uppercase; font-weight:800; background:#1d2433; color:#ffcf3f; padding:4px 12px; border-radius:6px; transform:rotate(-2deg); text-decoration:none; }
+  h1 { font-size:clamp(32px,5.6vw,54px); line-height:1.05; margin:14px 0 14px; }
+  .lead { font-size:19px; max-width:720px; margin:0; color:#3a3420; }
+  section { padding:48px 0; }
+  h2 { font-size:28px; margin:0 0 14px; display:inline-block; background:linear-gradient(transparent 60%,#ffcf3f 60%); padding:0 4px; }
+  .replies { display:grid; gap:22px; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); }
+  .reply { background:#fff; border:3px solid #1d2433; box-shadow:6px 6px 0 #1d2433; border-radius:18px; padding:16px 18px 18px; display:flex; flex-direction:column; gap:10px; }
+  .reply h3 { margin:0; font-size:19px; }
+  .reply pre { margin:0; white-space:pre-wrap; font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:#f5f3ea; border-radius:10px; padding:12px 14px; flex:1; }
+  .r1 { background:#ffe2e3; } .r2 { background:#d8f4f2; } .r3 { background:#e9e4ff; }
+  button.copy, .btn { display:inline-block; padding:9px 18px; border-radius:999px; background:#1d2433; color:#fff; font:700 15px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; text-decoration:none; border:0; cursor:pointer; align-self:flex-start; }
+  button.copy:hover, .btn:hover { transform:translateY(-2px); }
+  .shot { width:100%; border:3px solid #1d2433; box-shadow:6px 6px 0 #1d2433; border-radius:14px; display:block; }
+  .sig { max-width:600px; }
+  .steps { margin:10px 0 18px; padding-left:22px; }
+  .status { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .status code { background:#1d2433; color:#ffcf3f; padding:10px 14px; border-radius:10px; font-size:16px; }
+  .video { position:relative; aspect-ratio:16/9; border:3px solid #1d2433; box-shadow:6px 6px 0 #1d2433; border-radius:14px; overflow:hidden; }
+  .video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .small { font-size:14px; color:#5a5f6e; }
+  footer { background:#1d2433; color:#ffcf3f; padding:36px 0 50px; font-size:15px; }
+  footer a { color:#ffcf3f; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/">The LT Project</a>
+    <h1>The GTA 6 Out-of-Office Kit 🎮🌴</h1>
+    <p class="lead">For everyone who is "on GTA 6": copy-paste auto-replies, a video call background, an email signature and a status line. Free – take it, share it, send it to the friend who hasn't answered since November.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>1. The auto-reply</h2>
+    <p>Pick one, click Copy, paste it into Gmail (Settings → Vacation responder) or Outlook (Settings → Automatic replies).</p>
+    <div class="replies">
+      <div class="reply r1">
+        <h3>For work</h3>
+        <pre id="t1">Thank you for your email. I am currently out of the office on an important mission in Leonida, with limited access to email until next year.
+
+For urgent matters, please contact [colleague's name] at [email].
+
+If it is not urgent: see you next year.</pre>
+        <button class="copy" data-for="t1">Copy</button>
+      </div>
+      <div class="reply r2">
+        <h3>For friends &amp; family</h3>
+        <pre id="t2">I'm not ignoring you. I'm on GTA 6.
+
+Don't call me, I don't live here anymore. The snacks are stocked, the controller is charged, the door is locked.
+
+See you next year! 🎮</pre>
+        <button class="copy" data-for="t2">Copy</button>
+      </div>
+      <div class="reply r3">
+        <h3>Short and honest</h3>
+        <pre id="t3">Out of office. I'm on GTA 6. See you next year.</pre>
+        <button class="copy" data-for="t3">Copy</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#e6f7f6">
+  <div class="wrap">
+    <h2>2. Video call background</h2>
+    <p>For the meetings you can't skip. 1920×1080, works in Zoom, Microsoft Teams and Google Meet.</p>
+    <img class="shot" src="/ooo/GTA6-out-of-office_video-call-background.jpg" alt="Video call background: a red convertible driving into a sunset, OUT OF OFFICE, NEW OBJECTIVE: Stay inside until next year" loading="lazy">
+    <ol class="steps">
+      <li><b>Zoom:</b> Settings → Backgrounds &amp; effects → + → Add image.</li>
+      <li><b>Teams:</b> in a meeting, More → Video effects → Add new.</li>
+      <li><b>Google Meet:</b> Apply visual effects → Backgrounds → + Upload.</li>
+    </ol>
+    <a class="btn" href="/ooo/GTA6-out-of-office_video-call-background.jpg" download>Download background (JPG, 266 KB)</a>
+    <p class="small">Your own preview may look mirrored – the others in the call see the text the right way round.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>3. Email signature</h2>
+    <p>Add the image at the bottom of your signature (Gmail: Settings → Signature → insert image; Outlook: Settings → Compose and reply → Signature). Show it at 600 px wide.</p>
+    <img class="shot sig" src="/ooo/GTA6-out-of-office_email-signature.png" alt="Email signature: OUT OF OFFICE – I'm on GTA 6. See you next year." loading="lazy">
+    <p><a class="btn" href="/ooo/GTA6-out-of-office_email-signature.png" download>Download signature (PNG)</a></p>
+  </div>
+</section>
+
+<section style="background:#f1edff">
+  <div class="wrap">
+    <h2>4. Status line</h2>
+    <p>For Slack, Teams, Discord or WhatsApp:</p>
+    <div class="status">
+      <code id="t4">🎮 In Leonida – back next year</code>
+      <button class="copy" data-for="t4">Copy</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The soundtrack</h2>
+    <p>All of this comes from a comedy song about a guy who waited 12 years, quit his job on release day and was never seen again: <b>"I'm on GTA 6 (See You Next Year)"</b>.</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/s144H1d710g" title="I'm on GTA 6 (See You Next Year) – The LT Project" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+    <p>Streaming it? There is a free <a href="/streamers/">stream-safe version with a BRB screen</a>.</p>
+    <p class="small">Lyrics by me; the music and vocals were made with the AI tool Suno. This is an unofficial fan parody, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. The images on this page are stills from the music video, made with AI tools.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Shai Sayag – The LT Project · <a href="/">theltproject.com</a> · <a href="https://www.youtube.com/@DOLLYPRO2009">YouTube</a> · <a href="https://open.spotify.com/artist/3T0R9DBTIpQwxfduXm9hcN">Spotify</a></div>
+</footer>
+
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var text = document.getElementById(b.dataset.for).innerText;
+    var done = function () { var o = b.textContent; b.textContent = "Copied ✓"; setTimeout(function () { b.textContent = o; }, 1600); };
+    var fallback = function () { var t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); done(); };
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(done, fallback); }
+    else { fallback(); }
+  });
+});
+</script>
+</body>
+</html>
