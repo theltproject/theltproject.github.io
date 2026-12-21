@@ -81,6 +81,16 @@
   #soundBtn:hover { background:#fff; }
   .hero .credit { position:absolute; left:22px; bottom:22px; z-index:3; color:rgba(255,255,255,.8); font-size:13px; text-shadow:0 1px 6px rgba(0,0,0,.6); }
   @media (prefers-reduced-motion: reduce) { .hero video { display:none; } }
+
+  #xmas { padding:44px 0; background:#14532d; color:#fff; background-image:radial-gradient(circle at 12% 20%,rgba(255,255,255,.18) 0 2px,transparent 3px),radial-gradient(circle at 78% 35%,rgba(255,255,255,.14) 0 2px,transparent 3px),radial-gradient(circle at 40% 80%,rgba(255,255,255,.16) 0 2px,transparent 3px); background-size:120px 120px,90px 90px,150px 150px; }
+  #xmas .xg { display:grid; gap:26px; grid-template-columns:1fr; align-items:center; }
+  @media (min-width:860px){ #xmas .xg { grid-template-columns:1.25fr 1fr; } }
+  #xmas .vid { position:relative; aspect-ratio:16/9; border:3px solid #fff; border-radius:16px; overflow:hidden; box-shadow:6px 6px 0 #c1121f; background:#000; }
+  #xmas iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+  #xmas h2 { color:#fff; background:linear-gradient(transparent 60%,#c1121f 60%); }
+  #xmas .tag { display:inline-block; font-size:13px; letter-spacing:.16em; text-transform:uppercase; font-weight:800; background:#c1121f; padding:4px 12px; border-radius:6px; transform:rotate(-2deg); margin-bottom:10px; }
+  #xmas p { color:#e7f5ea; margin:10px 0 0; }
+  #xmas .social a { font-size:16px; padding:10px 18px; }
 </style>
 </head>
 <body>
@@ -113,11 +123,37 @@
   </div>
 </header>
 
+<section id="xmas">
+  <div class="wrap xg">
+    <div class="vid">
+      <iframe src="https://www.youtube-nocookie.com/embed/i3DTQWN0d0o" title="My Christmas List Is You – The LT Project" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div>
+      <div class="tag">New Christmas song 🎄</div>
+      <h2>My Christmas List Is You</h2>
+      <p>A little delivery robot spends December carrying everyone else's gifts – until he finds a card with one word on it: HOME. A warm Christmas pop song about getting home to the people you love.</p>
+      <p style="font-size:14px;opacity:.85">Lyrics by me; music made with the AI tool Suno. Animated video edited by me.</p>
+      <div class="social">
+        <a class="s-sp" href="https://open.spotify.com/track/33nS1mVICicdbW62ZtNCwE"><span>Listen on Spotify</span></a>
+        <a class="s-yt" href="https://youtu.be/i3DTQWN0d0o"><span>Watch on YouTube</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="songs">
   <div class="wrap">
     <h2>Songs</h2>
     <p class="sub">I write the lyrics and direct the music. The music is made with the AI tool Suno, and every release says so.</p>
     <div class="grid">
+      <div class="card">
+        <img src="img/christmas-list.jpg" alt="My Christmas List Is You cover">
+        <div class="body">
+          <h3>My Christmas List Is You</h3>
+          <p>Christmas pop: a little robot who just wants to get home for Christmas. December 2026.</p>
+          <div class="links"><a href="https://youtu.be/i3DTQWN0d0o">Video</a><a href="https://open.spotify.com/track/33nS1mVICicdbW62ZtNCwE">Spotify</a></div>
+        </div>
+      </div>
       <div class="card">
         <img src="img/gta6.jpg" alt="I'm on GTA 6 (See You Next Year) cover">
         <div class="body">
