@@ -91,6 +91,10 @@
   #xmas .tag { display:inline-block; font-size:13px; letter-spacing:.16em; text-transform:uppercase; font-weight:800; background:#c1121f; padding:4px 12px; border-radius:6px; transform:rotate(-2deg); margin-bottom:10px; }
   #xmas p { color:#e7f5ea; margin:10px 0 0; }
   #xmas .social a { font-size:16px; padding:10px 18px; }
+  #xmas .robot { display:grid; gap:26px; grid-template-columns:1fr; align-items:center; margin-top:38px; padding-top:34px; border-top:2px dashed rgba(255,255,255,.35); }
+  @media (min-width:860px){ #xmas .robot { grid-template-columns:300px 1fr; } }
+  #xmas .robot video { width:100%; max-width:300px; aspect-ratio:9/16; justify-self:center; border:3px solid #fff; border-radius:16px; box-shadow:6px 6px 0 #c1121f; background:#000; }
+  #xmas h3 { color:#fff; font-size:26px; margin:0; }
 </style>
 </head>
 <body>
@@ -140,6 +144,17 @@
         <a class="s-sp" href="https://music.lnk.to/9EJvT7"><span>All streaming services</span></a>
         <a class="s-sp" href="https://open.spotify.com/playlist/4vB4DgSgUNImAVk1TJC9QM"><span>Indie Christmas 2026 playlist</span></a>
       </div>
+    </div>
+  </div>
+  <div class="wrap robot">
+    <video src="img/robot-christmas-greeting.mp4" poster="img/robot-christmas-greeting.jpg" controls playsinline preload="none"></video>
+    <div>
+      <div class="tag">New 🤖</div>
+      <h3>A Christmas message from the little robot</h3>
+      <p>He helped Santa deliver the presents this year (he took the stairs… very slowly). Now he has one more thing to say – and it ends with the chorus.</p>
+      <p>Feel free to send it to friends and family for Christmas! 🎄</p>
+      <p style="font-size:14px;opacity:.85">Music made with the AI tool Suno, robot voice made with AI; script and edit by me.</p>
+      <div class="social"><a class="s-yt" href="img/robot-christmas-greeting.mp4" download><span>Download the video</span></a></div>
     </div>
   </div>
 </section>
